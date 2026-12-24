@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photography Packages</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<h2>📷 CaptureMoments</h2>
+<a href="index.html" class="btn">Home</a>
+</header>
+
+<section class="section">
+<h2>Our Photography Packages</h2>
+<div id="packageList" class="cards"></div>
+</section>
+
+<script src="js/script.js"></script>
+<script>
+const box = document.getElementById("packageList");
+box.innerHTML = packages.map((p,i) => `
+<div class="package-card">
+<h3>${p.name}</h3>
+<div class="price">${money(p.price)}</div>
+<p>Duration: ${p.duration}</p>
+<a href="booking.html?package=${i}" class="btn">Book Now</a>
+</div>
+`).join("");
+</script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Booking Confirmation</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<h2>📷 CaptureMoments</h2>
+<a href="index.html" class="btn">Home</a>
+</header>
+
+<section class="form-section">
+<div class="form-card">
+<h2>Booking Submitted!</h2>
+<div id="confirmationDetails" class="summary"></div>
+<a href="my-bookings.html" class="btn">My Bookings</a>
+<a href="index.html" class="btn dark">Home</a>
+</div>
+</section>
+
+<script src="js/script.js"></script>
+<script>
+const booking = JSON.parse(localStorage.getItem("lastBooking") || "null");
+const box = document.getElementById("confirmationDetails");
+
+if (booking) {
+    box.innerHTML = `
+        <h3>Booking Details</h3>
+        <p>Booking ID: ${booking.id}</p>
+        <p>Customer: ${booking.customerName}</p>
+        <p>Photographer: ${booking.photographerName}</p>
+        <p>Event: ${booking.event}</p>
+        <p>Package: ${booking.packageName}</p>
+        <p>Date: ${booking.date}</p>
+        <p>Time: ${booking.time}</p>
+        <p>Amount: ${money(booking.amount)}</p>
+        <p>Status: ${booking.status}</p>
+    `;
+} else {
+    box.textContent = "No recent booking found.";
+}
+</script>
+</body>
+</html>

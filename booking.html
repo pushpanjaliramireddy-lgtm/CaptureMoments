@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Photographer</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<h2>📷 CaptureMoments</h2>
+<a href="index.html" class="btn">Home</a>
+</header>
+
+<section class="form-section">
+<div class="form-card">
+<h2>Photography Booking</h2>
+
+<form id="bookingForm">
+
+<label>Customer Name</label>
+<input type="text" id="customerName" required>
+
+<label>Email</label>
+<input type="email" id="customerEmail" required>
+
+<label>Phone Number</label>
+<input type="tel" id="customerPhone" pattern="[0-9]{10}" required>
+
+<label>Select Photographer</label>
+<select id="photographerSelect" required>
+<option value="">Choose Photographer</option>
+</select>
+
+<label>Event Type</label>
+<select id="eventType" required>
+<option value="">Select Event</option>
+<option>Wedding</option>
+<option>Birthday</option>
+<option>Pre-Wedding</option>
+<option>Engagement</option>
+<option>Other</option>
+</select>
+
+<label>Select Package</label>
+<select id="packageSelect" required>
+<option value="">Choose Package</option>
+</select>
+
+<label>Booking Date</label>
+<input type="date" id="bookingDate" required>
+
+<label>Booking Time</label>
+<input type="time" id="bookingTime" required>
+
+<div class="summary">
+<p>Selected Amount: <strong id="bookingAmount">₹0</strong></p>
+</div>
+
+<button type="submit" class="btn">Confirm Booking</button>
+
+</form>
+<div id="bookingMessage" class="message"></div>
+</div>
+</section>
+
+<script src="js/script.js"></script>
+<script src="js/booking.js"></script>
+</body>
+</html>

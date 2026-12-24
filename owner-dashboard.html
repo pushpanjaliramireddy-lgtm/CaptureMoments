@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Owner Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+<h2>📷 CaptureMoments - Owner Dashboard</h2>
+<button class="btn" onclick="ownerLogout()">Logout</button>
+</header>
+
+<main id="ownerDashboard">
+
+<section class="section">
+<h2>Owner Dashboard</h2>
+
+<div class="cards">
+<div class="card">
+<h3>Total Customers</h3>
+<h1 id="totalCustomers">0</h1>
+</div>
+
+<div class="card">
+<h3>Total Photographers</h3>
+<h1 id="totalPhotographers">0</h1>
+</div>
+
+<div class="card">
+<h3>Total Bookings</h3>
+<h1 id="totalBookings">0</h1>
+</div>
+
+<div class="card">
+<h3>Total Booking Value</h3>
+<h1 id="totalAmount">₹0</h1>
+</div>
+</div>
+</section>
+
+<section class="section">
+<h2>Customer Details</h2>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+</tr>
+</thead>
+<tbody id="customerList"></tbody>
+</table>
+</div>
+</section>
+
+<section class="section">
+<h2>All Photography Bookings</h2>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Booking ID</th>
+<th>Customer</th>
+<th>Phone</th>
+<th>Photographer</th>
+<th>Package</th>
+<th>Date</th>
+<th>Amount</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="ownerBookingList"></tbody>
+</table>
+</div>
+</section>
+
+</main>
+
+<script src="js/script.js"></script>
+<script src="js/owner.js"></script>
+</body>
+</html>
