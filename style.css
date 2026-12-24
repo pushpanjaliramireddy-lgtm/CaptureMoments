@@ -1,0 +1,278 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #252535;
+}
+
+header {
+    background: #171c29;
+    color: white;
+    padding: 18px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h2 {
+    color: #ff5799;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff5799;
+}
+
+.btn {
+    display: inline-block;
+    background: #ed2780;
+    color: white;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 7px;
+    text-decoration: none;
+    cursor: pointer;
+    margin: 5px 3px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #c91b68;
+}
+
+.secondary {
+    background: transparent;
+    border: 2px solid white;
+}
+
+.dark {
+    background: #171c29;
+}
+
+.hero {
+    min-height: 390px;
+    padding: 65px 8%;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+    linear-gradient(90deg,rgba(0,0,0,.8),rgba(0,0,0,.2)),
+    url("https://images.unsplash.com/photo-1519741497674-611481863552?w=1600");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #ff5799;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 22px;
+}
+
+.section {
+    padding: 40px 5%;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.card, .form-card, .package-card {
+    padding: 20px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.08);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.card h3, .package-card h3 {
+    margin: 12px 0;
+}
+
+.card p, .package-card p {
+    margin: 9px 0;
+    line-height: 1.5;
+}
+
+.price {
+    color: #ed2780;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 12px;
+}
+
+.available {
+    color: green;
+    font-weight: bold;
+}
+
+.unavailable {
+    color: red;
+    font-weight: bold;
+}
+
+.center {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.quick-access {
+    text-align: center;
+    background: #f6eafa;
+}
+
+footer {
+    background: #171c29;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 2;
+}
+
+/* Forms */
+
+.form-section {
+    min-height: 75vh;
+    padding: 40px 15px;
+    background: #f6f5fa;
+}
+
+.form-card {
+    max-width: 480px;
+    margin: auto;
+    text-align: left;
+}
+
+.form-card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-card label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+}
+
+.form-card input,
+.form-card select,
+.form-card textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.form-card button {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.form-card p {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.message {
+    text-align: center;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.summary {
+    background: #f9eaf2;
+    padding: 18px;
+    border-radius: 8px;
+    margin: 15px 0;
+    line-height: 2;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background: #171c29;
+    color: white;
+}
+
+.gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+@media(max-width:700px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .section {
+        padding: 25px 4%;
+    }
+}
